@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>牧羊少年的奇幻之旅 · 五章连玩</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<main id="stage" aria-label="风铃山谷，第三人称牧羊探索游戏"></main>
+<div class="shade"></div>
+<header id="chapter"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M2 32h48M10 37h32M19 42h14M14 29a12 12 0 0 1 24 0M26 3v10M8 11l7 7M44 11l-7 7M3 21l7 3m39-3-7 3"/></svg><div><small>第一章　/　安达卢西亚</small><h1>风铃山谷</h1></div></header>
+<nav>
+<button id="sound" title="声音" aria-label="声音"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14"/><path id="mute" d="M3 3l18 18"/></svg></button>
+<button id="chapters" title="选择章节" aria-label="选择章节">章节</button>
+<button id="help" title="操作指南" aria-label="操作指南"><svg viewBox="0 0 24 24"><path d="M12 6Q6 3 2 6v13q5-3 10 0 5-3 10 0V6q-5-3-10 0v13"/></svg></button>
+<button id="pause" title="暂停 (Esc)" aria-label="暂停"><svg viewBox="0 0 24 24"><path stroke-width="3.3" d="M8 5v14m8-14v14"/></svg></button>
+</nav>
+<div id="flock"></div><div id="marker"></div><div id="hint"></div><div id="line" role="status"></div><div id="saved" role="status"></div>
+<div id="gauge"><i></i></div>
+<footer id="controls"><span><kbd>WASD</kbd> 移动</span><span><kbd>Shift</kbd> 小跑</span><span><kbd>F</kbd> 吹口哨 / 长按蓄力</span><span><kbd>H</kbd> 风向指引</span><span>拖动鼠标 · 环视</span></footer>
+<section id="touch"><div id="pad"><b></b></div><button data-key="KeyH">指引</button><button data-key="Space">倾听</button><button data-key="KeyF">口哨</button><button data-key="KeyE">交互</button></section>
+<div id="veil"></div><div id="book" hidden>炼金术典籍<br><em>哲人石　·　硫磺与水银　·　长生不老药</em><br>Tab / 点此合上书</div>
+<section id="trial" hidden><small></small><h2></h2><div id="art"></div><p></p><div id="choices"></div><progress max="1" value="0"></progress></section>
+<dialog id="menu"><small></small><h2></h2><p></p><div id="list"></div><div id="settings"><label>字幕大小<select id="typeSize"><option value="1">标准</option><option value="1.23">大</option><option value="1.46">特大</option></select></label><label><input type="checkbox" id="assist"> 节奏辅助</label><label><input type="checkbox" id="lite"> 低负载</label></div><button id="resume">继续旅程</button><button id="browse">选择章节</button><button id="restart">重玩本章</button></dialog>
+<div id="failure" hidden>无法启动 3D 画面，请用支持 WebGL 的 Chrome 或 Edge 打开完整的 WebDemo 文件夹中的 index.html。</div>
+<script src="three.min.js"></script><script src="landscape.js"></script><script src="game.js"></script>
+<script src="levels.js"></script><script src="details.js"></script><script src="trials.js"></script><script src="journey.js"></script>
+</body></html>
